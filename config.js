@@ -21,8 +21,8 @@ window.profile = {
   showClock: true,
   music: {
     src: 'assets/music.mp3',
-    title: 'After Hours',
-    artist: 'Midnight Skyline',
+    title: 'one of wun',
+    artist: 'Gunna',
     cover: 'assets/skyline.webp',
     volume: 0.35, // 0 to 1
     loop: true,
