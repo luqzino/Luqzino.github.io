@@ -11,7 +11,6 @@ window.profile = {
   links: {
     discord: '@luqzino', // A handle copies on click. A full URL opens directly.
     telegram: 'https://t.me/luqzino',
-    github: 'https://github.com/luqzino',
     instagram: '',
     tiktok: '',
     x: '',
