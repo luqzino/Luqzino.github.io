@@ -9,7 +9,8 @@ window.profile = {
   },
   phrases: ['somewhere above the city.', 'in silence.', 'midnight.'],
   links: {
-    discord: '',
+    discord: '@luqzino', // A handle copies on click. A full URL opens directly.
+    telegram: 'https://t.me/luqzino',
     github: 'https://github.com/luqzino',
     instagram: '',
     tiktok: '',
@@ -29,6 +30,7 @@ window.profile = {
   },
   animation: {
     enabled: true,
+    parallax: true,
     entranceMs: 2000,
     driftSeconds: 38,
     typeMs: 82,

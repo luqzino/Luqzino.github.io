@@ -9,10 +9,10 @@ Edit [config.js](config.js) and refresh. Keep the quotation marks around text an
 | Setting | What to change |
 | --- | --- |
 | `name`, `phrases` | Set the heading and the list of lowercase lines. Reduced motion displays the first line. |
-| `links` | Paste full HTTPS profile or invite URLs. Leave unused entries empty. Add objects with `label` and `url` to `custom`. Only the repository owner's GitHub profile is enabled initially. |
+| `links` | Paste full HTTPS profile or invite URLs. Leave unused entries empty. Add objects with `label` and `url` to `custom`. Telegram and GitHub open directly. A Discord handle beginning with @ copies the username without the @ for Add Friend. Replace the handle with a full Discord URL to link directly. |
 | `showShare`, `showClock` | Toggle native sharing or link copying and the desktop New York clock. |
 | `music` | Set title, artist, cover, volume from 0 to 1, loop and playOnEnter. Set src to an empty string to remove the player. |
-| `animation` | Change the entrance, typing, deletion and hold times in milliseconds. Drift uses seconds. Set enabled to false to stop motion. The device's reduced-motion preference always wins. |
+| `animation` | Change the entrance, typing, deletion and hold times in milliseconds. Drift uses seconds. Set parallax to false to disable mouse tracking. Set enabled to false to stop motion. The device's reduced-motion preference always wins. |
 
 ## Replace the media
 
@@ -24,7 +24,7 @@ Overwrite the files below or edit the corresponding config paths. Use media you 
 - **assets/music.mp3** — Replace the 48-second ambient loop and update the title and artist. Playback starts on entry when allowed. Visitors can press Play if blocked. Missing or unsupported audio hides the player.
 - **assets/favicon.svg** — Replace the tab icon if desired.
 
-The included skyline and anonymous avatar are AI-generated artwork. The instrumental “After Hours” was synthesized for this page. “Midnight Skyline” is a project credit. Manrope is bundled under the [SIL Open Font License](assets/OFL.txt).
+The skyline is AI-generated. The monochrome avatar is an AI-assisted close-up of the supplied painting. The instrumental “After Hours” was synthesized for this page. “Midnight Skyline” is a project credit. Manrope is bundled under the [SIL Open Font License](assets/OFL.txt).
 
 ## Preview and publish
 
