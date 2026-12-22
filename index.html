@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07080a">
+  <title>Luqzino — Midnight Skyline</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="city">
+      <canvas id="fallback"></canvas>
+      <img id="skyline" alt="" hidden>
+      <video muted loop playsinline preload="none" hidden></video>
+    </div>
+  </div>
+  <div class="shade" aria-hidden="true"></div>
+  <button id="enter"><span>click to enter</span></button>
+  <main inert>
+    <section class="identity" aria-labelledby="name">
+      <div class="portrait" aria-hidden="true"><span></span><img alt="" hidden></div>
+      <h1 id="name" tabindex="-1">Luqzino</h1>
+      <p class="bio"><span id="phrase" aria-hidden="true"></span></p>
+      <nav aria-label="Social links"></nav>
+      <output id="notice"></output>
+    </section>
+    <section id="player" aria-label="Music player" hidden>
+      <audio preload="metadata"></audio>
+      <img class="cover" alt="">
+      <div class="track"><strong></strong><span></span></div>
+      <button id="toggle" aria-label="Play"></button>
+      <button id="sound" aria-label="Mute"></button>
+      <input id="volume" type="range" max="100" aria-label="Volume" step="1">
+      <input id="seek" type="range" aria-label="Playback position" value="0" step="0.1">
+    </section>
+    <div class="clock" hidden>
+      <svg viewBox="0 0 24 24"><path d="M21 14A9.3 9.3 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/></svg>
+      New York <time></time>
+    </div>
+  </main>
+  <noscript>Enable JavaScript to enter Luqzino’s profile.</noscript>
+</body>
+</html>
