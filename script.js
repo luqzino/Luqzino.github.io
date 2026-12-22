@@ -71,6 +71,7 @@ function type(index = 0, count = 0, deleting = false) {
   phrase.textContent = line.slice(0, count);
   let delay = deleting ? animation.eraseMs : animation.typeMs;
   if (!deleting && count === line.length) {
+    if (phrases.length === 1) return;
     deleting = true;
     delay = animation.holdMs;
   } else if (deleting && count === 0) {

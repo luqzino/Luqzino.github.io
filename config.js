@@ -7,7 +7,7 @@ window.profile = {
     video: 'assets/skyline.mp4',
     useVideo: false, // Switch on after adding the optional MP4.
   },
-  phrases: ['somewhere above the city.', 'in silence.', 'midnight.'],
+  phrases: ['unavailable.'],
   links: {
     discord: '@luqzino', // A handle copies on click. A full URL opens directly.
     telegram: 'https://t.me/luqzino',
