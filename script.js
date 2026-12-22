@@ -102,7 +102,6 @@ motion.addEventListener('change', updateMotion);
 updateMotion();
 
 const paths = {
-  telegram: 'M2.1 10.7 20.8 3c1.3-.5 2 .2 1.7 1.7l-3 15c-.2 1.2-.9 1.5-2 .8l-6-4.5c-.7-.5-.6-1 .1-1.7l6.1-6c.4-.4.1-.7-.4-.4l-8.6 5.5c-.7.4-1.4.5-2.1.3l-4.5-1.4c-1.4-.4-1.4-1 0-1.6Z',
   discord: 'M5 4 9 3l.7 1.6a18 18 0 0 1 4.6 0L15 3l4 1c3 4 4.4 9 4 14l-5 2.6-1.3-2 2.2-1.2-.6-.5a15 15 0 0 1-12.6 0l-.6.5 2.2 1.2-1.3 2L1 18C.6 13 2 8 5 4Zm3 6a1.9 2.3 0 1 0 .01 0Zm8 0a1.9 2.3 0 1 0 .01 0Z',
   x: 'M2 2h6.3l5 6.7L19 2h2.5l-7.1 8.2L23 22h-6.3l-5.5-7.5L4.7 22H2.2l7.9-9.1Zm3.6 1.8L17.7 20.2h1.7L7.3 3.8Z',
   tiktok: 'M13 2h4a5 5 0 0 0 5 5v4a9 9 0 0 1-5-1.5v6a7 7 0 1 1-8-7v4a3.1 3.1 0 1 0 4 3Z',
@@ -151,7 +150,7 @@ if (links.discord?.startsWith('@')) {
   };
   $('nav').append(discord);
 }
-for (const label of ['Discord', 'Telegram', 'Instagram', 'TikTok', 'X']) {
+for (const label of ['Discord', 'Instagram', 'TikTok', 'X']) {
   const key = label.toLowerCase();
   link(key, links[key], label);
 }
